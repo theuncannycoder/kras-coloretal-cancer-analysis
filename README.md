@@ -1,8 +1,5 @@
 # kras-coloretal-cancer-analysis
 Exploratory bioinformatics analysis of KRAS alterations and overall-survival patterns in colorectal cancer using cBioPortal.
-# KRAS Alterations in Colorectal Cancer
-
-### A Bioinformatics Mini-Project
 
 ## Project Overview
 
